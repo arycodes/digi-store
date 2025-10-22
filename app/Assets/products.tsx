@@ -1,0 +1,62 @@
+// some sample products
+export const products = [
+  {
+    id: 1,
+    name: "UI Design System",
+    description: "Complete design system with components, patterns, and guidelines for modern web applications.",
+    icon: "",
+    price: "₹149",
+    purchaseUrl: "https://example.com/ui-design-system",
+    category: "Design",
+    liveUrl: "https://ui-design-system-demo.vercel.app",
+  },
+  {
+    id: 2,
+    name: "React Components Library",
+    description: "Pre-built, production-ready React components with TypeScript support and full documentation.",
+    icon: "",
+    price: "₹179",
+    purchaseUrl: "https://example.com/react-components",
+    category: "Development",
+    liveUrl: "https://react-components-demo.vercel.app",
+  },
+  {
+    id: 3,
+    name: "Web Development Course",
+    description: "Comprehensive course covering modern web development with Next.js, React, and Tailwind CSS.",
+    icon: "",
+    price: "₹199",
+    purchaseUrl: "https://example.com/web-dev-course",
+    category: "Education",
+  },
+  {
+    id: 4,
+    name: "Icon Pak Pro",
+    description: "2000+ customizable SVG icons i multiple styles. Perfect for any project.",
+    icon: "",
+    price: "₹129",
+    purchaseUrl: "https://example.com/icon-pak",
+    category: "Design",
+    liveUrl: "https://icon-pak-demo.vercel.app",
+  },
+  {
+    id: 5,
+    name: "Figma Templates",
+    description: "Ready-to-use Figma templates for landing pages, dashboards, and mobile apps.",
+    icon: "",
+    price: "₹139",
+    purchaseUrl: "https://example.com/figma-templates",
+    category: "Design",
+  },
+  {
+    id: 6,
+    name: "API Integration Guide",
+    description: "Step-by-step guide for integrating popular APIs with real-world examples and best practices.",
+    icon: "",
+    price: "₹159",
+    purchaseUrl: "https://example.com/api-guide",
+    category: "Development",
+  },
+];
+
+// icons for future purpose
